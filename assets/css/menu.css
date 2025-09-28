@@ -1,0 +1,77 @@
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        /* Estilo del contenedor del menú */
+        .menu-container {
+            background-color: #110d16;
+            overflow: hidden;
+        }
+
+        /* Estilo del menú */
+        .menu {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 14px 20px;
+            color: white;
+        }
+
+        .menu a {
+            color: white;
+            text-decoration: none;
+            padding: 14px 20px;
+            display: block;
+        }
+
+        .menu a:hover {
+            background-color: #575757;
+        }
+
+        /* Estilo del botón del menú en móvil */
+        .menu-toggle {
+            display: none;
+            font-size: 24px;
+            cursor: pointer;
+            background: none;
+            border: none;
+            color: white;
+        }
+
+        /* Menú de navegación en escritorio */
+        .menu-items {
+            display: flex;
+        }
+
+        .menu-items li {
+            list-style: none;
+        }
+
+        /* Menú de navegación en móvil */
+        .menu-items.mobile {
+            display: none;
+            flex-direction: column;
+        }
+
+        .menu-items.mobile.active {
+            display: flex;
+        }
+
+        @media (max-width: 768px) {
+            .menu-items {
+                display: none;
+                flex-direction: column;
+                width: 100%;
+            }
+
+            .menu-items.active {
+                display: flex;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+        }
+    

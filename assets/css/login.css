@@ -1,0 +1,107 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+  }
+  
+  body{
+    background-image: url('../assets/image/Toy.png');     /*aqui podemos insertar una imagen de fondo de pantalla en login*/
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+  }
+  .login {
+      width: 470px;                     /*tamaño de ancho de la caja*/
+      background-color: rgba(147, 150, 165, 0.925);               /*aqui podemos cambiar colores de la caja de inicion y registro*/
+      padding: 5%;                     /*para alargar la caja hacia abajo*/
+      margin: auto;                    /* para cambiar de posicion el fomulario centrado izquierdo y derecho*/
+      margin-top: 30px;                /*para subir la caja cerca del menu*/
+      border-radius: 25px;             /*para doblar las esquinas d el caja*/
+      font-family: 'calibri';
+      color: white;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);           /*las sombras de la caja de formulario*/
+  }
+  
+                      /*parte de redes sociales donde devemos acomodar */
+  .social-container {
+    margin: 25px 0;
+    }
+    
+    .social-container a {
+    border: 2px solid #0e0a0a;
+    border-radius: 50%;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10%;
+    height: 40px;
+    width: 40px;
+      
+    }
+  
+  .h2{                                /*este h2 significa en donde se encuentra el titulo del formulario*/
+    
+    font-size: 41px;                /*tamaño de letra de titulo de formulario*/
+    
+    margin-bottom: 10px;            /*tipo de pixelaje dentro del titulo*/
+    color: rgb(194, 22, 36);                 /*color del texto dentro del boton*/
+                  
+    
+  }
+    
+    .controls{                       /*aqui el asterisco significa de donde tomamos la parte que editaremos dentro de la caja de escrito*/
+      width: 100%;                /*aqui podemos alargar la caja de lado derecho*/
+      background: #f2f3ef;       /*aqui podemos pintar las cajas del formulario*/ 
+      padding: 8px;                /*aqui ponemos la caja un poquito abajo para separar*/
+      border-radius: 10px;         /*aqui podemos redondear las esquinas de del formulario*/
+      margin-bottom: 2px;         /*aqui podemos agigantar la caja entera*/
+      border: 1px; solid #1f53c5;  /*esta casi no funciona*/
+      font-family: 'calibri';      /*tipo de letra*/
+      font-size: 18px;             /*para comprimir la caja en flaca*/
+  }
+  
+  .button{           /*aqui el asterisco significa de donde tomamos la parte que editaremos*/
+    width: 100%;                    /*tamaño de largo de boton*/
+    background: #df0b0b;          /*color del boton de caja de adentro*/
+    border: none;
+    padding: 10px;                  /*para hacer la caja alargada haci abajo*/
+    color: white;                 /*color del texto dentro del boton*/
+    margin: 16px 0;
+    font-size: 16px;                /*el tamaño de la letra dentro del boton*/
+    border-radius: 10px;         /*aqui podemos redondear las esquinas de del formulario*/
+  }
+  
+  .button:hover{
+    color: #3115cf;
+  }
+  
+  .button1{           /*aqui el asterisco significa de donde tomamos la parte que editaremos*/
+    width: 100%;                    /*tamaño de largo de boton*/
+    background: #2b0bdf;          /*color del boton de caja de adentro*/
+    text-align: center;
+    padding: 10px;                  /*para hacer la caja alargada haci abajo*/
+    color: white;                 /*color del texto dentro del boton*/
+    margin: 16px 0;
+    font-size: 16px;                /*el tamaño de la letra dentro del boton*/
+    border-radius: 10px;         /*aqui podemos redondear las esquinas de del formulario*/
+  }
+  
+  .button1:hover{
+    color: #13f338;
+  }
+  
+  .h6{
+    font-size: 18px;                /*tamaño de letra de titulo de formulario*/
+    
+    margin-bottom: 10px;            /*tipo de pixelaje dentro del titulo*/
+    color: rgb(33, 20, 219);                 /*color del texto dentro del boton*/
+  }
+                 /*aqui cambiamos el color de los nombres de login hasta abajo*/
+  .h7{
+    font-size: 25px;                /*tamaño de letra de titulo de formulario*/
+    
+    margin-bottom: 10px;            /*tipo de pixelaje dentro del titulo*/
+    color: rgb(25, 23, 32);                 /*color del texto dentro del boton*/
+  }
